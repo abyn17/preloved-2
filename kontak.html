@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Preloved</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="logo" width="100" height="100">
+        <nav>   
+            <a href="index.html">Beranda</a>
+            <a href="produk.html">Produk</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+    
+    <main>
+        <h1>Kontak Kami</h1>
+        <p>Jika Anda memiliki pertanyaan atau ingin menghubungi kami, silakan gunakan informasi kontak berikut:</p>
+        
+        <section>
+            <h2>Alamat</h2>
+            <p>Jl. Contoh Alamat No. 123, Kota Contoh, Negara Contoh</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.099137496393!2d106.79535427475084!3d-6.250666393737828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f1724eddef1b%3A0x8c8fdf6b1dfa0c78!2sOrbis!5e0!3m2!1sid!2sid!4v1796286795026!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+
+        <section>
+            <h2>Formulir Pengaduan</h2>
+            <p>Silakan isi formulir di bawah ini untuk mengirimkan pengaduan atau pertanyaan Anda:</p>
+            <form action="submit_form.php" method="post">
+                <label for="name">Nama:</label><br>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="message">Pesan:</label><br>
+                <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+                <input type="submit" value="Kirim">
+            </form>
+
+            <p>
+                <fieldset>
+                    <legend>Produk Bermasalah</legend>
+                    <input type="radio" id="produk1" name="produk" value="Produk 1">
+                    <label for="produk1">Produk 1</label><br>
+                    <input type="radio" id="produk2" name="produk" value="Produk 2">
+                    <label for="produk2">Produk 2</label><br>
+                    <input type="radio" id="produk3" name="produk" value="Produk 3">
+                    <label for="produk3">Produk 3</label><br>
+                </fieldset>
+            </p>
+
+            <p> 
+                <fieldset>
+                    <legend>Jenis Masalah</legend>
+                    <input type="checkbox" id="masalah1" name="masalah1" value="Masalah 1">
+                    <label for="masalah1">Masalah 1</label><br>
+                    <input type="checkbox" id="masalah2" name="masalah2" value="Masalah 2">
+                    <label for="masalah2">Masalah 2</label><br>
+                    <input type="checkbox" id="masalah3" name="masalah3" value="Masalah 3">
+                    <label for="masalah3">Masalah 3</label><br>
+                </fieldset>
+            </p>
+
+            <p> 
+                <label for="prioritas">Prioritas:</label><br>
+                <select id="prioritas" name="prioritas">
+                    <option value="rendah">Rendah</option>
+                    <option value="sedang">Sedang</option>
+                    <option value="tinggi">Tinggi</option>
+                </select>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Preloved. All rights reserved.</p>
+    </footer>
+    
+</body>
+</html>
